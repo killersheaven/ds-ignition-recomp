@@ -1,0 +1,29 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Dead Space: Ignition",
+  "system": "Xbox 360",
+  "type": "recomp",
+  "project": "DSI Recomp",
+  "status": "in-progress",
+  "targets": [
+    "Windows"
+  ],
+  "toolchain": "ReXGlue SDK",
+  "approach": "The Xbox 360 PowerPC executable is statically recompiled to native x86-64 C++ with the ReXGlue SDK, whose Xenia-derived runtime provides the kernel, GPU and audio layers.",
+  "original": {
+    "serial": "58410A7B"
+  },
+  "maintainers": [
+    {
+      "name": "killersheaven",
+      "link": "https://github.com/killersheaven"
+    }
+  ],
+  "links": [
+    {
+      "label": "Releases",
+      "url": "https://github.com/killersheaven/ds-ignition-recomp/releases"
+    }
+  ],
+  "notes": "Boots to the title screen and menus; the Hardware Crack minigame is playable on Windows. Other minigames, a full playthrough and saves are being tested. Needs your own Xbox 360 (XBLA) package. Xbox LIVE features are not planned."
+}
